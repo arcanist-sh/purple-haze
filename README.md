@@ -2,7 +2,10 @@
 
 A Zola theme with Catppuccin colors built for developer tool landing pages and documentation. Four modes, dark/light theming, full-text search, and keyboard navigation out of the box.
 
-**Live examples:** [arcanist.sh](https://arcanist.sh) (product) &middot; [hx docs](https://arcanist.sh/hx/) (docs) &middot; [bhc docs](https://arcanist.sh/bhc/) (docs)
+> **Status:** this is the original arcanist.sh theme, as released in early 2026, and it is no longer
+> actively developed. arcanist.sh and its documentation sites have since moved to a quieter design,
+> which is published as its own theme, [vellum](https://github.com/arcanist-sh/vellum). Start a new
+> site with vellum; purple-haze stays available for sites that use its four modes.
 
 ## Quick start
 
